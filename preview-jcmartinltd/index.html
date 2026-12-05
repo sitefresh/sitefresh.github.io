@@ -1,0 +1,88 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>J C Martin Ltd | Concept redesign by Sitefresh</title><meta name="robots" content="noindex">
+<meta name="description" content="J C Martin Ltd is an electrical contractor working out of Unit 5c at Rosefield Mills in Dumfries, covering the town and the miles around it. This page">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B1220;--paper:#FBFAF8;--line:#E5E2DC;--muted:#55617A;--accent:#1D3B5C;--soft:#F1EFEA}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.12;letter-spacing:-.01em;margin:0}
+a{color:inherit}
+.strip{background:var(--ink);color:#F8FAFC;font-size:12.5px;letter-spacing:.02em;padding:9px 16px;text-align:center}
+.strip b{color:#fff}
+header{position:sticky;top:0;z-index:5;background:rgba(251,250,248,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{font-family:'Fraunces',Georgia,serif;font-size:20px;font-weight:700;line-height:1.15;max-width:60%}
+nav{display:flex;gap:22px;font-size:14.5px;color:var(--muted)}
+nav a{text-decoration:none}nav a:hover{color:var(--ink)}
+.callbtn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:9px;white-space:nowrap}
+.hero{display:grid;grid-template-columns:1.35fr .9fr;gap:48px;align-items:start;padding:56px 0 40px}
+.eyebrow{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:16px}
+h1{font-size:clamp(32px,4.6vw,52px)}
+.lede{font-size:18.5px;color:#39445C;margin:20px 0 28px;max-width:56ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 22px;border-radius:10px;font-weight:600;text-decoration:none;font-size:15.5px}
+.p{background:var(--accent);color:#fff}
+.o{border:1.5px solid var(--ink);color:var(--ink);background:transparent}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 18px 40px -28px rgba(11,18,32,.45)}
+.panel h3{font-size:17px;margin-bottom:14px}
+.fact{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid var(--line);font-size:14.5px}
+.fact:first-of-type{border-top:0}
+.fact span:first-child{color:var(--muted)}
+.fact span:last-child{font-weight:600;text-align:right}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:22px 0 8px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 15px;font-size:13.5px;color:#2A3348}
+section{padding:44px 0;border-top:1px solid var(--line)}
+.kicker{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:12px}
+h2{font-size:clamp(24px,3vw,34px);margin-bottom:10px}
+.sub{color:var(--muted);max-width:60ch;margin:0 0 30px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{margin:0;font-size:14.8px;color:#45506A}
+.two{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:start}
+.prose p{font-size:16.5px;color:#39445C;margin:0 0 16px}
+.facts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.facts li{padding:13px 0;border-bottom:1px solid var(--line);font-size:14.6px;display:flex;justify-content:space-between;gap:16px}
+.facts li b{font-weight:600;text-align:right}
+.cta{background:var(--accent);color:#fff;border-radius:18px;padding:40px;display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center}
+.cta h2{color:#fff;font-size:clamp(24px,3vw,32px);margin-bottom:10px}
+.cta p{margin:0;color:rgba(255,255,255,.92);font-size:16px;max-width:48ch}
+.cta .btn{background:#fff;color:var(--ink)}
+footer{background:var(--ink);color:#CBD5E1;padding:44px 0 26px;font-size:14.2px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer b{color:#fff;font-size:16px;font-family:'Fraunces',Georgia,serif}
+footer a{color:#fff;text-decoration:none}
+.note{font-size:12.4px;color:#94A3B8;margin-top:28px;border-top:1px solid #1E293B;padding-top:18px;max-width:80ch}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:0 0 46px}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:230px;object-fit:cover;border-radius:14px;display:block;background:#EDEAE4}
+.gallery figcaption{font-size:12.8px;color:var(--muted);margin-top:9px;line-height:1.5}
+@media(max-width:760px){.gallery{grid-template-columns:1fr 1fr}.gallery img{height:170px}}
+@media(max-width:900px){.hero,.two,.cta,.fgrid{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}nav{display:none}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}.hd{flex-wrap:wrap}.brand{max-width:100%}}
+</style></head><body>
+<div class="strip">A concept preview built by <b>Sitefresh</b> for J C Martin Ltd, using details from its public website. Not an official site.</div>
+<header><div class="wrap hd"><div class="brand">J C Martin Ltd</div><nav><a href="#services">The trade</a><a href="#about">The business</a><a href="#contact">Contact</a></nav><a class="callbtn" href="tel:+441387255512">01387 255512</a></div></header>
+<div class="wrap hero">
+  <div>
+    <div class="eyebrow">Rosefield Mills, Dumfries · Electrical contractor</div>
+    <h1>An electrician in Dumfries, with a phone number that works even when the website does not</h1>
+    <p class="lede">J C Martin Ltd is an electrical contractor working out of Unit 5c at Rosefield Mills in Dumfries, covering the town and the miles around it. This page is a draft of what a visitor should find when they look the business up.</p>
+    <div class="btns"><a class="btn p" href="tel:+441387255512">Call 01387 255512</a><a class="btn o" href="#contact">What the page would say</a></div>
+    <div class="chips"><div class="chip">Electrician</div><div class="chip">Dumfries DG2 7DA</div><div class="chip">Rated 5.0 on Google</div><div class="chip">Local coverage</div></div>
+  </div>
+  <aside class="panel"><h3>At a glance</h3><div class="fact"><span>Telephone</span><span>01387 255512</span></div><div class="fact"><span>Based</span><span>Unit 5c, Rosefield Mills, Dumfries DG2 7DA</span></div><div class="fact"><span>Trade</span><span>Electrical contractor</span></div><div class="fact"><span>Reviews</span><span>5.0 on Google</span></div></aside>
+</div>
+
+<section id="services"><div class="wrap"><div class="kicker">What we do</div><h2>What an electrician's page should answer</h2><p class="sub">A visitor arrives with a job in mind and wants to know two things quickly: can you do it, and how do they reach you.</p><div class="grid"><div class="card"><h3>The trade</h3><p>Electrical work in Dumfries and the surrounding area.</p></div><div class="card"><h3>Where</h3><p>Unit 5c, Rosefield Mills, Dumfries DG2 7DA.</p></div><div class="card"><h3>Reaching you</h3><p>One telephone number, on every screen, tappable on a phone.</p></div><div class="card"><h3>Proof</h3><p>The 5.0 rating the business already holds on Google, shown rather than left behind.</p></div><div class="card"><h3>Local</h3><p>A page that says plainly which town and which streets it covers.</p></div><div class="card"><h3>Enquiries</h3><p>A short form for anyone who would rather write than ring.</p></div></div></div></section>
+<section id="about"><div class="wrap two"><div class="prose"><div class="kicker">About</div><h2>A page that answers before it sells</h2><p>J C Martin Ltd is an electrical contractor based at Rosefield Mills in Dumfries, and holds a 5.0 rating from its Google reviews.</p><p>Right now the business has a domain and an email address on it, but the web server behind the domain is not answering, so anyone who types the address in gets an error page from Cloudflare instead of the company.</p><p>This draft is what that visitor could have found instead: the trade, the address, the telephone number, and the rating, all on one page that works on a phone.</p><p>The wording here is deliberately plain because the facts are the ones already public. Replace any line with the way you would say it and it becomes yours.</p></div><ul class="facts"><li><span>Trade</span><b>Electrical contractor</b></li><li><span>Based</span><b>Dumfries DG2 7DA</b></li><li><span>Rating</span><b>5.0 on Google</b></li><li><span>Telephone</span><b>01387 255512</b></li></ul></div></section>
+<section id="contact"><div class="wrap"><div class="cta"><div><h2>Ring about a job</h2><p>Call 01387 255512, or email steven@jcmartinltd.com, and say what the job is and where it is.</p></div><div><a class="btn" href="tel:+441387255512">Call 01387 255512</a></div></div></div></section>
+<footer><div class="wrap fgrid">
+<div><b>J C Martin Ltd</b><br>Unit 5c, Rosefield Mills, Dumfries DG2 7DA<br><a href="tel:+441387255512">01387 255512</a> &middot; <a href="mailto:steven@jcmartinltd.com">steven@jcmartinltd.com</a></div>
+<div>Where the work is<br>Dumfries and the surrounding area</div>
+<div>What this draft is<br>A concept page built by Sitefresh from public listing details, not the company's own site</div>
+</div><div class="wrap"><div class="note">This is an unofficial concept page showing how a modern, mobile-friendly version of this homepage could look. Every detail on it comes from the business's own current website. Reply to the message we sent to take it further, or to ask us to remove it.</div></div></footer>
+</body></html>
