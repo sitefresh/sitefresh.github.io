@@ -1,32 +1,82 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Waypoint Accounting Solutions, LLC | Concept redesign by Sitefresh</title><meta name="robots" content="noindex">
+<title>Waypoint Accounting Solutions | Concept redesign by Sitefresh</title><meta name="robots" content="noindex">
+<meta name="description" content="Waypoint Accounting Solutions is a Plymouth CPA firm working with individuals, partnerships and corporations across Plymouth County and Barnstable Cou">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#FAFAFA;--ink:#0F172A;--accent:#B45309}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-h1,h2{font-family:Inter,Inter,serif;line-height:1.2}
-.bar{background:#0F172A;color:#fff;font-size:13px;padding:8px 16px;text-align:center}
-header{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;max-width:1100px;margin:auto}
-header b{font-size:18px}a.call{color:var(--ink);font-weight:600;text-decoration:none}
-.hero{max-width:1100px;margin:auto;padding:40px 24px 56px;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
-.hero h1{font-size:clamp(28px,5vw,46px);margin:0 0 14px}.hero p{font-size:18px;color:#334155;margin:0 0 24px}
-.btn{display:inline-block;padding:14px 22px;border-radius:10px;font-weight:600;text-decoration:none;margin:0 10px 10px 0}
-.p{background:var(--accent);color:#fff}.o{border:2px solid var(--ink);color:var(--ink)}
-.card{background:#0F172A;color:#fff;border-radius:16px;padding:28px}.card h3{margin:0 0 10px}.card p{color:#cbd5e1;margin:6px 0}
-section{max-width:1100px;margin:auto;padding:24px}h2{font-size:28px}
-.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.s{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:20px;font-weight:500}
-footer{background:#0F172A;color:#cbd5e1;padding:28px 24px;font-size:14px}footer div{max-width:1100px;margin:auto}
-.note{font-size:12px;opacity:.8;margin-top:12px}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:20px}}
+:root{--ink:#0B1220;--paper:#FBFAF8;--line:#E5E2DC;--muted:#55617A;--accent:#123B52;--soft:#F1EFEA}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.12;letter-spacing:-.01em;margin:0}
+a{color:inherit}
+.strip{background:var(--ink);color:#F8FAFC;font-size:12.5px;letter-spacing:.02em;padding:9px 16px;text-align:center}
+.strip b{color:#fff}
+header{position:sticky;top:0;z-index:5;background:rgba(251,250,248,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:700;line-height:1.15;max-width:60%}
+nav{display:flex;gap:22px;font-size:14.5px;color:var(--muted)}
+nav a{text-decoration:none}nav a:hover{color:var(--ink)}
+.callbtn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:9px;white-space:nowrap}
+.hero{display:grid;grid-template-columns:1.35fr .9fr;gap:48px;align-items:start;padding:56px 0 40px}
+.eyebrow{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:16px}
+h1{font-size:clamp(32px,4.6vw,52px)}
+.lede{font-size:18.5px;color:#39445C;margin:20px 0 28px;max-width:56ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 22px;border-radius:10px;font-weight:600;text-decoration:none;font-size:15.5px}
+.p{background:var(--accent);color:#fff}
+.o{border:1.5px solid var(--ink);color:var(--ink);background:transparent}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 18px 40px -28px rgba(11,18,32,.45)}
+.panel h3{font-size:17px;margin-bottom:14px}
+.fact{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid var(--line);font-size:14.5px}
+.fact:first-of-type{border-top:0}
+.fact span:first-child{color:var(--muted)}
+.fact span:last-child{font-weight:600;text-align:right}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:22px 0 8px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 15px;font-size:13.5px;color:#2A3348}
+section{padding:44px 0;border-top:1px solid var(--line)}
+.kicker{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:12px}
+h2{font-size:clamp(24px,3vw,34px);margin-bottom:10px}
+.sub{color:var(--muted);max-width:60ch;margin:0 0 30px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{margin:0;font-size:14.8px;color:#45506A}
+.two{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:start}
+.prose p{font-size:16.5px;color:#39445C;margin:0 0 16px}
+.facts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.facts li{padding:13px 0;border-bottom:1px solid var(--line);font-size:14.6px;display:flex;justify-content:space-between;gap:16px}
+.facts li b{font-weight:600;text-align:right}
+.cta{background:var(--accent);color:#fff;border-radius:18px;padding:40px;display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center}
+.cta h2{color:#fff;font-size:clamp(24px,3vw,32px);margin-bottom:10px}
+.cta p{margin:0;color:rgba(255,255,255,.92);font-size:16px;max-width:48ch}
+.cta .btn{background:#fff;color:var(--ink)}
+footer{background:var(--ink);color:#CBD5E1;padding:44px 0 26px;font-size:14.2px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer b{color:#fff;font-size:16px;font-family:'Playfair Display',Georgia,serif}
+footer a{color:#fff;text-decoration:none}
+.note{font-size:12.4px;color:#94A3B8;margin-top:28px;border-top:1px solid #1E293B;padding-top:18px;max-width:80ch}
+@media(max-width:900px){.hero,.two,.cta,.fgrid{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}nav{display:none}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}.hd{flex-wrap:wrap}.brand{max-width:100%}}
 </style></head><body>
-<div class="bar">Concept preview built by Sitefresh from Waypoint Accounting Solutions, LLC's public website. Not an official site.</div>
-<header><b>Waypoint Accounting Solutions, LLC</b><a class="call" href="tel:+15087320252">508.732.0252</a></header>
-<div class="hero"><div><h1>A Plymouth CPA firm for Eastern Massachusetts businesses</h1><p>Waypoint Accounting Solutions sets up a proper accounting model through the year so tax time brings no surprises: tax preparation and planning, QuickBooks, benefit plan audit support, controllership and financial management.</p>
-<a class="btn p" href="tel:+15087320252">Talk to us</a><a class="btn o" href="tel:+15087320252">Call now: 508.732.0252</a></div>
-<div class="card"><h3>Who we serve</h3><p>Businesses across Eastern Massachusetts</p><p>Individual, partnership and corporate returns</p></div></div>
-<section><h2>What we do</h2><div class="g"><div class="s">Tax preparation and planning</div><div class="s">QuickBooks</div><div class="s">Employee benefit plan audit support</div><div class="s">Controllership</div><div class="s">Consolidation</div><div class="s">Financial management</div></div></section>
-<section><h2>Get in touch</h2><p>Call 508.732.0252 or email info@waypointaccounting.com.</p></section>
-<footer><div><b>Waypoint Accounting Solutions, LLC</b><br>Plymouth, MA<br>508.732.0252 | info@waypointaccounting.com
-<div class="note">This is an unofficial concept page showing how a modern, mobile-friendly version of your homepage could look. All details come from your current website. Reply to the email we sent to take it further, or to ask us to remove it.</div></div></footer>
+<div class="strip">A concept preview built by <b>Sitefresh</b> from Waypoint Accounting Solutions's public website. Not an official site.</div>
+<header><div class="wrap hd"><div class="brand">Waypoint Accounting Solutions</div><nav><a href="#services">Services</a><a href="#about">The firm</a><a href="#contact">Contact</a></nav><a class="callbtn" href="tel:+15087320252">508.732.0252</a></div></header>
+<div class="wrap hero">
+  <div>
+    <div class="eyebrow">Plymouth, Massachusetts · Accounting and tax</div>
+    <h1>Year-round accounting, so tax season stops being a surprise</h1>
+    <p class="lede">Waypoint Accounting Solutions is a Plymouth CPA firm working with individuals, partnerships and corporations across Plymouth County and Barnstable County, with tax planning, controllership and QuickBooks work running through the year rather than in one rush.</p>
+    <div class="btns"><a class="btn p" href="tel:+15087320252">Call the Plymouth office</a><a class="btn o" href="#contact">See the services</a></div>
+    <div class="chips"><div class="chip">Plymouth CPA firm</div><div class="chip">Individual, partnership and corporate returns</div><div class="chip">QuickBooks training</div><div class="chip">Controller and CFO support</div></div>
+  </div>
+  <aside class="panel"><h3>At a glance</h3><div class="fact"><span>Telephone</span><span>508.732.0252</span></div><div class="fact"><span>Email</span><span>info@waypointaccounting.com</span></div><div class="fact"><span>Office</span><span>Plymouth, Massachusetts</span></div><div class="fact"><span>Hours</span><span>Mon–Fri, 8:30 to 5:30</span></div></aside>
+</div>
+<section id="services"><div class="wrap"><div class="kicker">What we do</div><h2>What the firm does through the year</h2><p class="sub">The aim, in the firm's own words, is to set clients up with a proper business accounting model so tax time holds no unpleasant surprises.</p><div class="grid"><div class="card"><h3>Tax planning and preparation</h3><p>Individual, partnership and corporate returns, prepared and planned rather than filed at the last minute.</p></div><div class="card"><h3>Interim and part-time controller or CFO</h3><p>Senior financial oversight for a company that is not ready to hire one full time.</p></div><div class="card"><h3>Internal financial reporting</h3><p>Reporting that stands up when your bank or another third party relies on the numbers.</p></div><div class="card"><h3>Cash flow projections</h3><p>Forward-looking figures so decisions about hiring, stock and credit are made with the numbers in front of you.</p></div><div class="card"><h3>QuickBooks implementation and training</h3><p>Setting the books up properly and training the people who will keep them.</p></div><div class="card"><h3>Consolidations and foreign currency</h3><p>Group accounts and foreign currency translation for businesses that report across borders.</p></div></div></div></section>
+<section id="about"><div class="wrap two"><div class="prose"><div class="kicker">About</div><h2>A Plymouth firm built around the whole year</h2><p>Waypoint Accounting Solutions works from a Plymouth, Massachusetts office and describes its goal as setting clients up with a proper business accounting model throughout the year, so that tax time brings no unpleasant surprises.</p><p>The work covers every part of tax preparation and planning, including individual, partnership and corporate returns, and it goes past the return: strengthening a company's internal financial reporting and improving the relationship with its bank and other third parties that rely on that reporting.</p><p>The client list runs across the South Shore and the Cape, with towns named by the firm including Abington, Barnstable, Braintree, Bridgewater, Brockton, Cambridge, Canton, Dedham, Falmouth, Framingham, Holbrook, Middleboro, Milton, Natick, Newton, Norwell, Norwood, Plymouth, Quincy, Randolph, Rockland, Scituate, Waltham, Wellesley, Weymouth, Whitman and Woburn.</p><p>A client testimonial on the firm's own site comes from Jeff Gentilotti of General Insulation Company, who writes about working with Alison for five years and describes her as bright, meticulous and passionate about the work.</p></div><ul class="facts"><li><span>Firm</span><b>Plymouth CPA firm</b></li><li><span>Returns</span><b>Individual, partnership, corporate</b></li><li><span>Software</span><b>QuickBooks implementation and training</b></li><li><span>Coverage</span><b>Plymouth and Barnstable counties</b></li></ul></div></section>
+<section id="contact"><div class="wrap"><div class="cta"><div><h2>Talk to a Plymouth CPA firm</h2><p>Call 508.732.0252 or email info@waypointaccounting.com with the shape of the business and what you need done this year.</p></div><div><a class="btn" href="tel:+15087320252">Call 508.732.0252</a></div></div></div></section>
+<footer><div class="wrap fgrid">
+<div><b>Waypoint Accounting Solutions</b><br>Plymouth, Massachusetts<br><a href="tel:+15087320252">508.732.0252</a> &middot; <a href="mailto:info@waypointaccounting.com">info@waypointaccounting.com</a></div>
+<div>Office hours<br>Monday to Friday, 8:30 AM to 5:30 PM</div>
+<div>Where the clients are<br>Plymouth, Massachusetts, with clients across Plymouth County and Barnstable County</div>
+</div><div class="wrap"><div class="note">This is an unofficial concept page showing how a modern, mobile-friendly version of this homepage could look. Every detail on it comes from the business's own current website. Reply to the message we sent to take it further, or to ask us to remove it.</div></div></footer>
 </body></html>
