@@ -1,0 +1,88 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mostyn Estates Sawmill | Concept redesign by Sitefresh</title><meta name="robots" content="noindex">
+<meta name="description" content="The estate sawmill at Mostyn Hall saws home grown oak and native hardwood to order: beams, joists, boards and gate posts, all from woodlands managed u">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B1220;--paper:#FBFAF8;--line:#E5E2DC;--muted:#55617A;--accent:#23402C;--soft:#F1EFEA}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.12;letter-spacing:-.01em;margin:0}
+a{color:inherit}
+.strip{background:var(--ink);color:#F8FAFC;font-size:12.5px;letter-spacing:.02em;padding:9px 16px;text-align:center}
+.strip b{color:#fff}
+header{position:sticky;top:0;z-index:5;background:rgba(251,250,248,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:700;line-height:1.15;max-width:60%}
+nav{display:flex;gap:22px;font-size:14.5px;color:var(--muted)}
+nav a{text-decoration:none}nav a:hover{color:var(--ink)}
+.callbtn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:9px;white-space:nowrap}
+.hero{display:grid;grid-template-columns:1.35fr .9fr;gap:48px;align-items:start;padding:56px 0 40px}
+.eyebrow{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:16px}
+h1{font-size:clamp(32px,4.6vw,52px)}
+.lede{font-size:18.5px;color:#39445C;margin:20px 0 28px;max-width:56ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 22px;border-radius:10px;font-weight:600;text-decoration:none;font-size:15.5px}
+.p{background:var(--accent);color:#fff}
+.o{border:1.5px solid var(--ink);color:var(--ink);background:transparent}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 18px 40px -28px rgba(11,18,32,.45)}
+.panel h3{font-size:17px;margin-bottom:14px}
+.fact{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid var(--line);font-size:14.5px}
+.fact:first-of-type{border-top:0}
+.fact span:first-child{color:var(--muted)}
+.fact span:last-child{font-weight:600;text-align:right}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:22px 0 8px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 15px;font-size:13.5px;color:#2A3348}
+section{padding:44px 0;border-top:1px solid var(--line)}
+.kicker{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:12px}
+h2{font-size:clamp(24px,3vw,34px);margin-bottom:10px}
+.sub{color:var(--muted);max-width:60ch;margin:0 0 30px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{margin:0;font-size:14.8px;color:#45506A}
+.two{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:start}
+.prose p{font-size:16.5px;color:#39445C;margin:0 0 16px}
+.facts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.facts li{padding:13px 0;border-bottom:1px solid var(--line);font-size:14.6px;display:flex;justify-content:space-between;gap:16px}
+.facts li b{font-weight:600;text-align:right}
+.cta{background:var(--accent);color:#fff;border-radius:18px;padding:40px;display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center}
+.cta h2{color:#fff;font-size:clamp(24px,3vw,32px);margin-bottom:10px}
+.cta p{margin:0;color:rgba(255,255,255,.92);font-size:16px;max-width:48ch}
+.cta .btn{background:#fff;color:var(--ink)}
+footer{background:var(--ink);color:#CBD5E1;padding:44px 0 26px;font-size:14.2px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer b{color:#fff;font-size:16px;font-family:'Playfair Display',Georgia,serif}
+footer a{color:#fff;text-decoration:none}
+.note{font-size:12.4px;color:#94A3B8;margin-top:28px;border-top:1px solid #1E293B;padding-top:18px;max-width:80ch}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:0 0 46px}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:230px;object-fit:cover;border-radius:14px;display:block;background:#EDEAE4}
+.gallery figcaption{font-size:12.8px;color:var(--muted);margin-top:9px;line-height:1.5}
+@media(max-width:760px){.gallery{grid-template-columns:1fr 1fr}.gallery img{height:170px}}
+@media(max-width:900px){.hero,.two,.cta,.fgrid{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}nav{display:none}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}.hd{flex-wrap:wrap}.brand{max-width:100%}}
+</style></head><body>
+<div class="strip">A concept preview built by <b>Sitefresh</b> for Mostyn Estates Sawmill, using details from its public website. Not an official site.</div>
+<header><div class="wrap hd"><div class="brand">Mostyn Estates Sawmill</div><nav><a href="#services">What is sawn</a><a href="#about">The woodlands</a><a href="#contact">Contact</a></nav><a class="callbtn" href="tel:+441745561188">01745 561188</a></div></header>
+<div class="wrap hero">
+  <div>
+    <div class="eyebrow">Holywell, Flintshire · Home grown Welsh hardwood</div>
+    <h1>Oak from woodlands the Mostyn family has held since 1400</h1>
+    <p class="lede">The estate sawmill at Mostyn Hall saws home grown oak and native hardwood to order: beams, joists, boards and gate posts, all from woodlands managed under Forestry Commission guidelines, with a traceability certificate on every product.</p>
+    <div class="btns"><a class="btn p" href="tel:+441745561188">Call the sawmill</a><a class="btn o" href="#contact">What is sawn here</a></div>
+    <div class="chips"><div class="chip">Woodlands held since 1400</div><div class="chip">Home grown Welsh hardwood</div><div class="chip">Sawn to your requirements</div><div class="chip">Traceability certificate with every order</div></div>
+  </div>
+  <aside class="panel"><h3>At a glance</h3><div class="fact"><span>Telephone</span><span>01745 561188</span></div><div class="fact"><span>Mobile</span><span>07765 235 692</span></div><div class="fact"><span>Sawmill</span><span>Mostyn Hall, Holywell</span></div><div class="fact"><span>Postcode</span><span>CH8 9HN</span></div></aside>
+</div>
+
+<section id="services"><div class="wrap"><div class="kicker">What we do</div><h2>What leaves the sawmill</h2><p class="sub">All timber is sawn to your requirements, from a large section oak beam and joist down to a selection of native hardwood board.</p><div class="grid"><div class="card"><h3>Oak beams and joists</h3><p>Large section beams and joists sawn to the sizes the job needs, including restoration oak for older buildings.</p></div><div class="card"><h3>Native hardwood boards</h3><p>Boards from the estate's broadleaf woodlands, cut from oak and the other native species growing there.</p></div><div class="card"><h3>Gate posts</h3><p>Oak or softwood gate posts, always available from stock rather than made to wait for.</p></div><div class="card"><h3>General softwood</h3><p>Softwood timber carried in stock for everyday work.</p></div><div class="card"><h3>Restoration work</h3><p>Oak beam, joist and board for repairing and matching older buildings.</p></div><div class="card"><h3>Traceable timber</h3><p>Every product leaves with a traceability certificate saying where the tree grew.</p></div></div></div></section>
+<section id="about"><div class="wrap two"><div class="prose"><div class="kicker">About</div><h2>Timber from woodlands that have been worked for centuries</h2><p>The estate woodlands at Mostyn in Flintshire and the Gloddaeth woodlands at Llandudno in Conwy have been in the Mostyn family since 1400. Active management going back several hundred years is what has kept them producing a sustainable timber resource for the estate.</p><p>The oak cut here has been in buildings a long time: home grown oak beams lifted into Mostyn Hall in 1552 are described by the estate as still as strong and sound as the day they were placed.</p><p>The woodlands are mostly ancient or ancient semi-natural woodland, managed to Forestry Commission guidelines to keep their visual and environmental character while growing good commercial timber for the future.</p><p>Timber is selected for felling or thinning, and the areas are replanted with native species, which is how the hardwood supply is kept going rather than run down. Quotations come from Richard Davies at the estate sawmill.</p></div><ul class="facts"><li><span>Woodlands</span><b>Mostyn, Flintshire and Gloddaeth, Conwy</b></li><li><span>In the family</span><b>Since 1400</b></li><li><span>Contact</span><b>Richard Davies</b></li><li><span>Certification</span><b>Traceability certificate with every product</b></li></ul></div></section>
+<section id="contact"><div class="wrap"><div class="cta"><div><h2>Ask for a quotation</h2><p>Call the sawmill on 01745 561188, or email mail@mostynsawmill.co.uk with the sizes and the species you need and Richard Davies will come back with a price.</p></div><div><a class="btn" href="tel:+441745561188">Call 01745 561188</a></div></div></div></section>
+<footer><div class="wrap fgrid">
+<div><b>Mostyn Estates Sawmill</b><br>Mostyn Hall, Holywell, Flintshire CH8 9HN<br><a href="tel:+441745561188">01745 561188</a> &middot; <a href="mailto:mail@mostynsawmill.co.uk">mail@mostynsawmill.co.uk</a></div>
+<div>Where to find it<br>Mostyn Hall, Holywell, Flintshire CH8 9HN</div>
+<div>The estate office<br>Mostyn Estates Ltd, Mostyn Court, 2 Mostyn Street, Llandudno LL30 2PS, 01492 876 977</div>
+</div><div class="wrap"><div class="note">This is an unofficial concept page showing how a modern, mobile-friendly version of this homepage could look. Every detail on it comes from the business's own current website. Reply to the message we sent to take it further, or to ask us to remove it.</div></div></footer>
+</body></html>
