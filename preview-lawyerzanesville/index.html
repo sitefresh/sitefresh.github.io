@@ -1,32 +1,82 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Law Office of Stacey L. James | Concept redesign by Sitefresh</title><meta name="robots" content="noindex">
+<meta name="description" content="Family and juvenile cases, criminal, bankruptcy, landlord and tenant, estate planning, real estate and business matters, from an office on Main Street">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#FAFAFA;--ink:#0F172A;--accent:#1F3A5F}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-h1,h2{font-family:Playfair Display,Inter,serif;line-height:1.2}
-.bar{background:#0F172A;color:#fff;font-size:13px;padding:8px 16px;text-align:center}
-header{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;max-width:1100px;margin:auto}
-header b{font-size:18px}a.call{color:var(--ink);font-weight:600;text-decoration:none}
-.hero{max-width:1100px;margin:auto;padding:40px 24px 56px;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
-.hero h1{font-size:clamp(28px,5vw,46px);margin:0 0 14px}.hero p{font-size:18px;color:#334155;margin:0 0 24px}
-.btn{display:inline-block;padding:14px 22px;border-radius:10px;font-weight:600;text-decoration:none;margin:0 10px 10px 0}
-.p{background:var(--accent);color:#fff}.o{border:2px solid var(--ink);color:var(--ink)}
-.card{background:#0F172A;color:#fff;border-radius:16px;padding:28px}.card h3{margin:0 0 10px}.card p{color:#cbd5e1;margin:6px 0}
-section{max-width:1100px;margin:auto;padding:24px}h2{font-size:28px}
-.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.s{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:20px;font-weight:500}
-footer{background:#0F172A;color:#cbd5e1;padding:28px 24px;font-size:14px}footer div{max-width:1100px;margin:auto}
-.note{font-size:12px;opacity:.8;margin-top:12px}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:20px}}
+:root{--ink:#0B1220;--paper:#FBFAF8;--line:#E5E2DC;--muted:#55617A;--accent:#1F3A5F;--soft:#F1EFEA}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.12;letter-spacing:-.01em;margin:0}
+a{color:inherit}
+.strip{background:var(--ink);color:#F8FAFC;font-size:12.5px;letter-spacing:.02em;padding:9px 16px;text-align:center}
+.strip b{color:#fff}
+header{position:sticky;top:0;z-index:5;background:rgba(251,250,248,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:700;line-height:1.15;max-width:60%}
+nav{display:flex;gap:22px;font-size:14.5px;color:var(--muted)}
+nav a{text-decoration:none}nav a:hover{color:var(--ink)}
+.callbtn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:9px;white-space:nowrap}
+.hero{display:grid;grid-template-columns:1.35fr .9fr;gap:48px;align-items:start;padding:56px 0 40px}
+.eyebrow{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:16px}
+h1{font-size:clamp(32px,4.6vw,52px)}
+.lede{font-size:18.5px;color:#39445C;margin:20px 0 28px;max-width:56ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 22px;border-radius:10px;font-weight:600;text-decoration:none;font-size:15.5px}
+.p{background:var(--accent);color:#fff}
+.o{border:1.5px solid var(--ink);color:var(--ink);background:transparent}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 18px 40px -28px rgba(11,18,32,.45)}
+.panel h3{font-size:17px;margin-bottom:14px}
+.fact{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid var(--line);font-size:14.5px}
+.fact:first-of-type{border-top:0}
+.fact span:first-child{color:var(--muted)}
+.fact span:last-child{font-weight:600;text-align:right}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:22px 0 8px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 15px;font-size:13.5px;color:#2A3348}
+section{padding:44px 0;border-top:1px solid var(--line)}
+.kicker{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:12px}
+h2{font-size:clamp(24px,3vw,34px);margin-bottom:10px}
+.sub{color:var(--muted);max-width:60ch;margin:0 0 30px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{margin:0;font-size:14.8px;color:#45506A}
+.two{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:start}
+.prose p{font-size:16.5px;color:#39445C;margin:0 0 16px}
+.facts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.facts li{padding:13px 0;border-bottom:1px solid var(--line);font-size:14.6px;display:flex;justify-content:space-between;gap:16px}
+.facts li b{font-weight:600;text-align:right}
+.cta{background:var(--accent);color:#fff;border-radius:18px;padding:40px;display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center}
+.cta h2{color:#fff;font-size:clamp(24px,3vw,32px);margin-bottom:10px}
+.cta p{margin:0;color:rgba(255,255,255,.92);font-size:16px;max-width:48ch}
+.cta .btn{background:#fff;color:var(--ink)}
+footer{background:var(--ink);color:#CBD5E1;padding:44px 0 26px;font-size:14.2px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer b{color:#fff;font-size:16px;font-family:'Playfair Display',Georgia,serif}
+footer a{color:#fff;text-decoration:none}
+.note{font-size:12.4px;color:#94A3B8;margin-top:28px;border-top:1px solid #1E293B;padding-top:18px;max-width:80ch}
+@media(max-width:900px){.hero,.two,.cta,.fgrid{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}nav{display:none}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}.hd{flex-wrap:wrap}.brand{max-width:100%}}
 </style></head><body>
-<div class="bar">Concept preview built by Sitefresh from the Law Office of Stacey L. James public website. Not an official site.</div>
-<header><b>Law Office of Stacey L. James</b><a class="call" href="tel:+17402977768">(740) 297-7768</a></header>
-<div class="hero"><div><h1>A general practice in Zanesville, open evenings and weekends</h1><p>Family and juvenile cases, criminal, bankruptcy, landlord and tenant, estate planning, real estate and business matters, from an office on Main Street in Zanesville, serving Southeastern Ohio.</p>
-<a class="btn p" href="tel:+17402977768">Call the office</a><a class="btn o" href="tel:+17402977768">Call now: (740) 297-7768</a></div>
-<div class="card"><h3>Evening and weekend appointments</h3><p>Consultations can be booked by phone or email outside working hours, which matters when a hearing or a custody date will not wait for a weekday.</p></div></div>
-<section><h2>What we do</h2><div class="g"><div class="s">Family and juvenile law</div><div class="s">Criminal, traffic and OVI</div><div class="s">Bankruptcy - a debt relief agency</div><div class="s">Landlord and tenant</div><div class="s">Estate planning and probate</div><div class="s">Real estate and business matters</div></div></section>
-<section><h2>Get in touch</h2><p>Call (740) 297-7768 or email stacey@lawyerzanesville.com to arrange a consultation. The office is at 301 Main Street, Suite D, Zanesville, Ohio.</p></section>
-<footer><div><b>Law Office of Stacey L. James</b><br>301 Main Street, Suite D, Zanesville, OH 43701<br>(740) 297-7768 &middot; stacey@lawyerzanesville.com
-<div class="note">This is an unofficial concept page showing how a modern, mobile-friendly version of your homepage could look. All details come from your current website. Reply to the message we sent to take it further, or to ask us to remove it.</div></div></footer>
+<div class="strip">A concept preview built by <b>Sitefresh</b> from Law Office of Stacey L. James's public website. Not an official site.</div>
+<header><div class="wrap hd"><div class="brand">Law Office of Stacey L. James</div><nav><a href="#services">What we handle</a><a href="#about">The office</a><a href="#contact">Contact</a></nav><a class="callbtn" href="tel:+17402977768">(740) 297-7768</a></div></header>
+<div class="wrap hero">
+  <div>
+    <div class="eyebrow">Zanesville, Ohio · General practice</div>
+    <h1>A general practice in Zanesville, open evenings and weekends</h1>
+    <p class="lede">Family and juvenile cases, criminal, bankruptcy, landlord and tenant, estate planning, real estate and business matters, from an office on Main Street, serving Southeastern Ohio.</p>
+    <div class="btns"><a class="btn p" href="tel:+17402977768">Call the office</a><a class="btn o" href="#contact">See what we handle</a></div>
+    <div class="chips"><div class="chip">Evening and weekend appointments</div><div class="chip">Serving Southeastern Ohio</div><div class="chip">Debt relief agency</div><div class="chip">Personal attention on every matter</div></div>
+  </div>
+  <aside class="panel"><h3>At a glance</h3><div class="fact"><span>Phone</span><span>(740) 297-7768</span></div><div class="fact"><span>Fax</span><span>(740) 617-0840</span></div><div class="fact"><span>Office</span><span>301 Main Street, Suite D</span></div><div class="fact"><span>Town</span><span>Zanesville, OH 43701</span></div></aside>
+</div>
+<section id="services"><div class="wrap"><div class="kicker">What we do</div><h2>The areas we handle</h2><p class="sub">A full service office, so most matters stay with one lawyer instead of being passed around.</p><div class="grid"><div class="card"><h3>Family and juvenile</h3><p>Divorce and dissolution, custody, child support, parenting time, adoption, civil protection orders and children services cases.</p></div><div class="card"><h3>Criminal</h3><p>Felonies, misdemeanors, traffic and OVI, and probation violations.</p></div><div class="card"><h3>Bankruptcy</h3><p>As a debt relief agency, the office helps people file for relief under the U.S. Bankruptcy Code.</p></div><div class="card"><h3>Landlord and tenant</h3><p>Evictions, lease review and drafting, and disputes between landlords and tenants.</p></div><div class="card"><h3>Estate planning and probate</h3><p>Wills and living wills, durable and healthcare powers of attorney, probate and estates.</p></div><div class="card"><h3>Real estate and business</h3><p>Deeds and land contracts, leases and rent to own, incorporation, contracts and business advising.</p></div></div></div></section>
+<section id="about"><div class="wrap two"><div class="prose"><div class="kicker">About</div><h2>How the office works</h2><p>This is a general practice serving Southeastern Ohio from 301 Main Street in Zanesville, which means a family matter, a criminal charge and a probate filing are not three separate relationships with three different firms.</p><p>The office works on the principle that communication is the point: listening to what the situation actually is, then working towards the resolution that fits it.</p><p>Evening and weekend appointments exist because the things that bring people here rarely happen at ten on a Tuesday morning.</p></div><ul class="facts"><li><span>Appointments</span><b>Evenings and weekends</b></li><li><span>Consultation</span><b>By phone or email</b></li><li><span>Coverage</span><b>Southeastern Ohio</b></li><li><span>Practice</span><b>General, full service</b></li></ul></div></section>
+<section id="contact"><div class="wrap"><div class="cta"><div><h2>Tell us what happened</h2><p>Call (740) 297-7768 or email stacey@lawyerzanesville.com to arrange a consultation, evenings and weekends included.</p></div><div><a class="btn" href="tel:+17402977768">Call (740) 297-7768</a></div></div></div></section>
+<footer><div class="wrap fgrid">
+<div><b>Law Office of Stacey L. James</b><br>301 Main Street, Suite D, Zanesville, OH 43701<br><a href="tel:+17402977768">(740) 297-7768</a> &middot; <a href="mailto:stacey@lawyerzanesville.com">stacey@lawyerzanesville.com</a></div>
+<div>Opening hours<br>Evening and weekend appointments available</div>
+<div>Find us<br>301 Main Street, Suite D, Zanesville, Ohio 43701</div>
+</div><div class="wrap"><div class="note">This is an unofficial concept page showing how a modern, mobile-friendly version of this homepage could look. Every detail on it comes from the business's own current website. Reply to the message we sent to take it further, or to ask us to remove it.</div></div></footer>
 </body></html>
